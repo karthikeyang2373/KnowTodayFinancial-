@@ -1,32 +1,89 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="KnowTodayFinancial — a unified market dashboard.">
-<title>KnowTodayFinancial | Market Dashboard</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="KnowTodayFinancial brings market information, commodity prices, indices, currencies and energy data into one clear dashboard.">
+  <title>KnowTodayFinancial — Market Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-<div class="layout">
-<aside class="sidebar" id="sidebar"><a class="brand" href="#"><span class="logo">K</span><span>KnowToday<small>FINANCIAL</small></span></a>
-<p class="eyebrow side-label">MARKET CATEGORIES</p><nav id="navigation">
-<button class="nav active" data-category="overview">◫ &nbsp; Overview</button><button class="nav" data-category="metals">◆ &nbsp; Gold & Silver</button>
-<button class="nav" data-category="vegetables">♧ &nbsp; Vegetables</button><button class="nav" data-category="stocks">↗ &nbsp; Stocks & Indices</button>
-<button class="nav" data-category="forex">⇄ &nbsp; Forex</button><button class="nav" data-category="crypto">₿ &nbsp; Crypto</button><button class="nav" data-category="energy">ϟ &nbsp; Fuel & Energy</button></nav>
-<div class="sidebar-note"><span class="dot"></span><b>Preview mode</b><p>Sample figures only. Live feeds will be connected in a later step.</p></div></aside>
-<main><header class="topbar"><button id="menu" class="menu" aria-label="Toggle menu">☰</button><div class="crumb">Markets / <b id="crumb">Overview</b></div><div class="top-right"><span class="status">● &nbsp; Preview data</span><button id="theme" class="theme" aria-label="Toggle theme">☼</button></div></header>
-<section class="welcome"><div><span class="eyebrow">YOUR DAILY MARKET BRIEFING</span><h1 id="heading">Market overview</h1><p>Track prices, compare movements and explore market history in one place.</p></div><span class="date" id="date"></span></section>
-<section class="market-meta"><div><small>REGION</small><b>India · INR ₹</b></div><div><small>LOCAL MARKET</small><b>Chennai, Tamil Nadu</b></div><div><small>DATA STATUS</small><b class="warning">Sample preview</b></div></section>
-<section class="section-title"><div><h2>Market snapshot</h2><p>Illustrative figures, not live quotes.</p></div><div class="ranges"><button data-range="1D">1D</button><button data-range="7D">7D</button><button class="chosen" data-range="1M">1M</button></div></section>
-<section class="cards">
-<article class="metric"><div class="metric-label">Gold · 24K / 10g <span class="gold">Au</span></div><strong>₹72,850</strong><em class="up">↗ 0.82%</em></article>
-<article class="metric"><div class="metric-label">Silver · 1kg <span class="silver">Ag</span></div><strong>₹91,200</strong><em class="up">↗ 0.34%</em></article>
-<article class="metric"><div class="metric-label">NIFTY 50 <span class="blue">N</span></div><strong>23,650.40</strong><em class="down">↘ 0.21%</em></article>
-<article class="metric"><div class="metric-label">USD / INR <span class="purple">$</span></div><strong>₹83.42</strong><em class="up">↗ 0.08%</em></article></section>
-<section class="columns"><article class="panel"><div class="panel-head"><div><h2 id="chart-heading">Gold price movement</h2><p>Illustrative trend · selected period</p></div><span class="tag">DEMO</span></div><div class="chart-total">₹72,850 <em class="up">+0.82%</em></div><canvas id="chart" aria-label="Illustrative price history chart"></canvas><p class="chart-caption">Historical prices will load here after API integration.</p></article>
-<article class="panel"><div class="panel-head"><div><h2>Popular markets</h2><p>Quick market watchlist</p></div></div><div class="watch"><div><span class="token gold">AU</span><span><b>Gold 24K</b><small>Precious metal</small></span><strong>₹72,850</strong><em class="up">+0.82%</em></div><div><span class="token silver">AG</span><span><b>Silver</b><small>Precious metal</small></span><strong>₹91,200</strong><em class="up">+0.34%</em></div><div><span class="token green">ON</span><span><b>Onion</b><small>Vegetable · ₹/kg</small></span><strong>₹38.00</strong><em class="down">−1.20%</em></div><div><span class="token blue">N50</span><span><b>NIFTY 50</b><small>Indian index</small></span><strong>23,650.40</strong><em class="down">−0.21%</em></div><div><span class="token purple">BTC</span><span><b>Bitcoin</b><small>Cryptocurrency</small></span><strong>$67,420</strong><em class="up">+1.65%</em></div></div></article></section>
-<section class="columns lower"><article class="panel"><h2>Data coverage plan</h2><p>Sources to connect in later phases</p><div class="source-row"><span>Gold & Silver</span><b>Precious-metal data provider</b></div><div class="source-row"><span>Vegetables</span><b>Agmarknet / mandi data</b></div><div class="source-row"><span>Stocks</span><b>Licensed market-data API</b></div><div class="source-row"><span>Forex & Crypto</span><b>Exchange / crypto APIs</b></div></article><article class="panel"><h2>Build progress</h2><p>Phase 1 · Frontend foundation</p><div class="progress"><span></span></div><ul class="tasks"><li>Responsive dashboard</li><li>Light / dark theme</li><li>Category navigation and chart range</li><li class="pending">Supabase + verified live APIs (next)</li></ul></article></section>
-<footer>© <span id="year"></span> KnowTodayFinancial · Educational market information, not investment advice.</footer>
-</main></div><script src="js/app.js"></script></body></html>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#" aria-label="KnowTodayFinancial home"><span class="brand-mark">K</span><span class="brand-copy">KnowToday<small>FINANCIAL</small></span></a>
+    <div class="side-caption">WORKSPACE</div>
+    <nav class="nav-list" aria-label="Market categories">
+      <button class="nav-item active" data-category="overview"><span>◫</span> Overview</button>
+      <button class="nav-item" data-category="metals"><span>◆</span> Gold &amp; Silver</button>
+      <button class="nav-item" data-category="vegetables"><span>♧</span> Vegetables</button>
+      <button class="nav-item" data-category="stocks"><span>↗</span> Stocks &amp; Indices</button>
+      <button class="nav-item" data-category="forex"><span>⇄</span> Forex</button>
+      <button class="nav-item" data-category="crypto"><span>₿</span> Crypto</button>
+      <button class="nav-item" data-category="energy"><span>ϟ</span> Fuel &amp; Energy</button>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="preview-card"><span class="preview-dot"></span><b>Preview environment</b><p>Values shown here are sample data until verified providers are connected.</p></div>
+      <div class="side-foot">MARKET INFORMATION · NOT ADVICE</div>
+    </div>
+  </aside>
+
+  <main class="main-area">
+    <header class="topbar">
+      <div class="topbar-left"><button class="icon-btn menu-btn" id="menu" aria-label="Open navigation">☰</button><div class="breadcrumb">Workspace <span>/</span> <b id="breadcrumb">Overview</b></div></div>
+      <div class="top-actions">
+        <label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="Search markets..." aria-label="Search markets"></label>
+        <span class="data-pill"><i></i> Demo data</span>
+        <button class="icon-btn" id="theme" aria-label="Switch colour theme" title="Switch theme">☾</button>
+      </div>
+    </header>
+
+    <section class="intro">
+      <div><div class="eyebrow">MARKET INTELLIGENCE, SIMPLIFIED</div><h1 id="page-title">Good morning. Here's your market overview.</h1><p>One place to explore market movements across India and global markets.</p></div>
+      <div class="date-chip"><span>◷</span><span id="date"></span></div>
+    </section>
+
+    <section class="notice" role="note"><span>ⓘ</span><p><b>Preview mode:</b> all prices and chart movements on this page are illustrative, not live market quotes. Connect verified data providers before relying on any figure.</p></section>
+
+    <section class="section-heading"><div><div class="eyebrow">AT A GLANCE</div><h2>Market snapshot</h2><p>Sample reference values · INR unless stated otherwise</p></div><div class="range-control" role="group" aria-label="Chart period"><button data-range="1D">1D</button><button data-range="7D">7D</button><button class="selected" data-range="1M">1M</button></div></section>
+
+    <section class="stat-grid" aria-label="Market summary">
+      <article class="stat-card"><div class="stat-top"><span>Gold · 24K / 10g</span><span class="asset-icon gold">Au</span></div><strong>₹72,850</strong><div class="stat-bottom"><span class="change positive">↗ 0.82%</span><span>Sample</span></div></article>
+      <article class="stat-card"><div class="stat-top"><span>Silver · 1kg</span><span class="asset-icon silver">Ag</span></div><strong>₹91,200</strong><div class="stat-bottom"><span class="change positive">↗ 0.34%</span><span>Sample</span></div></article>
+      <article class="stat-card"><div class="stat-top"><span>NIFTY 50</span><span class="asset-icon blue">N</span></div><strong>23,650.40</strong><div class="stat-bottom"><span class="change negative">↘ 0.21%</span><span>Sample</span></div></article>
+      <article class="stat-card"><div class="stat-top"><span>USD / INR</span><span class="asset-icon purple">$</span></div><strong>₹83.42</strong><div class="stat-bottom"><span class="change positive">↗ 0.08%</span><span>Sample</span></div></article>
+    </section>
+
+    <section class="content-grid">
+      <article class="surface chart-panel">
+        <div class="panel-heading"><div><div class="eyebrow">PRICE HISTORY</div><h2 id="chart-title">Gold price movement</h2><p>Illustrative trend for the selected period</p></div><span class="demo-tag">DEMO CHART</span></div>
+        <div class="chart-summary"><strong id="chart-value">₹72,850</strong><span class="change positive">+0.82%</span></div>
+        <div class="chart-wrap"><canvas id="chart" role="img" aria-label="Illustrative market trend chart"></canvas></div>
+        <div class="chart-legend"><span><i></i> Sample price movement</span><span id="range-label">Last 30 days</span></div>
+      </article>
+      <article class="surface watch-panel">
+        <div class="panel-heading"><div><div class="eyebrow">QUICK ACCESS</div><h2>Popular markets</h2><p>Example instruments to explore</p></div><span class="round-icon">↗</span></div>
+        <div class="watch-list" id="watch-list">
+          <div class="watch-row" data-search="gold 24k precious metal"><span class="watch-token gold">AU</span><span class="watch-name"><b>Gold 24K</b><small>Precious metal · ₹/10g</small></span><b class="watch-price">₹72,850</b><span class="change positive">+0.82%</span></div>
+          <div class="watch-row" data-search="silver precious metal"><span class="watch-token silver">AG</span><span class="watch-name"><b>Silver</b><small>Precious metal · ₹/kg</small></span><b class="watch-price">₹91,200</b><span class="change positive">+0.34%</span></div>
+          <div class="watch-row" data-search="onion vegetable chennai"><span class="watch-token green">ON</span><span class="watch-name"><b>Onion</b><small>Vegetable · ₹/kg</small></span><b class="watch-price">₹38.00</b><span class="change negative">−1.20%</span></div>
+          <div class="watch-row" data-search="nifty 50 stock index india"><span class="watch-token blue">N50</span><span class="watch-name"><b>NIFTY 50</b><small>Indian index · points</small></span><b class="watch-price">23,650.40</b><span class="change negative">−0.21%</span></div>
+          <div class="watch-row" data-search="bitcoin crypto"><span class="watch-token purple">BTC</span><span class="watch-name"><b>Bitcoin</b><small>Cryptocurrency · USD</small></span><b class="watch-price">$67,420</b><span class="change positive">+1.65%</span></div>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>No matching markets. Try another search.</p>
+      </article>
+    </section>
+
+    <section class="content-grid lower-grid">
+      <article class="surface info-panel"><div class="eyebrow">DATA SOURCES</div><h2>Coverage roadmap</h2><p>Each category needs a suitable, verified source.</p><div class="source-line"><span>Gold &amp; Silver</span><b>Precious-metals provider</b></div><div class="source-line"><span>Vegetables</span><b>Agmarknet / mandi data</b></div><div class="source-line"><span>Stocks &amp; Indices</span><b>Licensed market-data API</b></div><div class="source-line"><span>Forex &amp; Crypto</span><b>Currency / exchange APIs</b></div><div class="source-line"><span>Fuel &amp; Energy</span><b>Official price / energy feeds</b></div></article>
+      <article class="surface info-panel"><div class="eyebrow">PROJECT STATUS</div><h2>Building KnowTodayFinancial</h2><p>Frontend foundation · Phase 1</p><div class="progress-track"><span></span></div><ul class="status-list"><li>Responsive dashboard layout</li><li>Light and dark themes</li><li>Category navigation and search</li><li>Interactive 1D / 7D / 1M chart</li><li class="todo">Supabase database and verified live feeds</li></ul></article>
+    </section>
+    <footer><span>© <span id="year"></span> KnowTodayFinancial</span><span>Educational market information · Not investment advice</span></footer>
+  </main>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>
